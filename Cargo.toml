@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Cross-platform speaker impedance, Thiele-Small parameter, and LCR measurement suite for Dayton Audio WT3"
 license = "Apache-2.0"
+repository = "https://github.com/balamuru/wt3-reborn"
 
 [lib]
 name = "wt3_reborn"
