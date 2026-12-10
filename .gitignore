@@ -1,0 +1,27 @@
+# Rust build outputs & release staging
+/target/
+/dist/
+**/*.rs.bk
+
+# Measurement exports, runtime state & secrets
+*.zma
+*.csv
+*.png
+*.log
+.env
+.env.*
+calibration.json
+sweeps.json
+drivers.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.swp
+*.swp
+.*.swp
+*.swo
+.*.swo
+*~

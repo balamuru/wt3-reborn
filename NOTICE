@@ -1,0 +1,15 @@
+wt3-reborn
+Copyright 2026 wt3-reborn contributors
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-Party Data Attribution:
+
+Bundled loudspeaker driver specification index (data/drivers_slim.json):
+Data from driver-base (https://github.com/JonathanDCohen/driver-base),
+licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+Third-Party Vendored Software:
+
+uPlot v1.6.32 (web/vendor/uPlot.iife.min.js, web/vendor/uPlot.min.css):
+https://github.com/leeoniya/uPlot
+Licensed under the MIT License.
